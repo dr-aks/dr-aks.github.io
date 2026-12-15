@@ -3,22 +3,23 @@
   "citations": 1963,
   "h_index": 27,
   "i10_index": 44,
-  "orcid_works": 93,
-  "orcid_journal_articles": 91,
+  "orcid_works": 94,
+  "orcid_journal_articles": 92,
   "profiles": {
     "scholar": "https://scholar.google.com/citations?user=eSKL8HgAAAAJ",
     "orcid": "https://orcid.org/0000-0002-5240-3472"
   },
-  "last_updated": "2026-12-14",
+  "last_updated": "2026-12-15",
   "note": "Headline figures follow Google Scholar; the publication list follows the curated ORCID record. Scholar's item count runs ahead because it folds in preprints, chapters and duplicate records.",
   "sources": {
     "scholar": {
-      "status": "ok",
-      "fetched": "2026-12-14"
+      "status": "failed",
+      "error": "HTTP Error 403: Forbidden",
+      "last_ok": "2026-12-14"
     },
     "orcid": {
       "status": "ok",
-      "fetched": "2026-12-14"
+      "fetched": "2026-12-15"
     },
     "wos": {
       "status": "failed",
